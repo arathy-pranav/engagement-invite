@@ -1142,7 +1142,7 @@
   }
   /* Page 1 keeps the existing centered editorial system, with the date countdown replacing the photo as the closing focal point. */
   .hero .hero-countdown-block{
-    width:min(820px,100%);
+    width:min(100%,58.5vw);
     margin:clamp(30px,4.5vw,52px) auto 0;
   }
   .hero .countdown-heading{
@@ -1422,6 +1422,7 @@
     .hero .hero-breath--left-soft{left:-48px;bottom:-30px;width:clamp(90px,24vw,112px);transform:rotate(33deg);opacity:.16;filter:blur(14px)}
   }
   @media(max-width:420px){
+    .hero .hero-countdown-block{width:min(100%,320px)}
     .hero .hero-eyebrow{font-size:11px;letter-spacing:.17em;gap:9px}
     .hero .hero-eyebrow::before,.hero .hero-eyebrow::after{width:19px}
     .hero .hero-couple-title{font-size:clamp(40px,12.8vw,58px)}
