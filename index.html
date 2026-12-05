@@ -1142,7 +1142,7 @@
   }
   /* Page 1 keeps the existing centered editorial system, with the date countdown replacing the photo as the closing focal point. */
   .hero .hero-countdown-block{
-    width:min(100%,58.5vw);
+    width:min(100%,52vw,760px);
     margin:clamp(30px,4.5vw,52px) auto 0;
   }
   .hero .countdown-heading{
@@ -1244,6 +1244,7 @@
   }
   @media(max-width:760px){
     .hero .hero-countdown-block{margin-top:clamp(27px,6vw,38px)}
+    .hero .hero-countdown-block{width:min(100%,360px)}
     .hero .countdown{gap:clamp(5px,1.7vw,10px)}
     .hero .count-label{font-size:clamp(10px,3vw,14px)}
     .hero .count-number{font-size:clamp(26px,8.9vw,42px)}
