@@ -7,11 +7,13 @@ venue and RSVP. The existing stationery design, photographs and animations are r
 
 Open `index.html` in a modern browser with `assets/` beside it, or serve the
 repository with a local static server. The public invitation is hosted on GitHub Pages:
-https://tiyajfrancis.github.io/engagement-webpage/
+https://arathy-pranav.github.io/engagement-invite/
+
+GitHub Pages publishes the `main` branch from the repository root. This is a static
+site, so no build command or package installation is required.
 
 ## Verified on 10 November 2026
 
-- The deployed HTML exactly matched the repository's default branch before these fixes.
 - Both Maps links and `assets/venue-maps-qr.png` use the same directions destination:
   `8.877032,76.593229`. QR contents were decoded and compared with the links.
   The couple must still confirm that this is the intended venue entrance.
