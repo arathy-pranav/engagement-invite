@@ -19,7 +19,9 @@
   <title>Arathy &amp; Pranav | Engagement Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Noto+Sans+Malayalam:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Disabled Malayalam font link retained for future re-enable.
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Noto+Sans+Malayalam:wght@400;500;600&display=swap" rel="stylesheet">
+-->
   <style>
   :root {
     --terracotta:#A75D43;
@@ -54,63 +56,65 @@
   .nav a:hover::after,.nav a:focus-visible::after{content:'';position:absolute;right:0;bottom:2px;left:0;height:1px;background:var(--terracotta)}
   */
   /* Compact language switch with a single smoothly sliding selected-state pill. */
+  /* Disabled Malayalam language-toggle CSS retained for future re-enable.
   .hero-language-switcher{
-    position:absolute;
-    z-index:8;
-    top:clamp(16px,2.3vw,28px);
-    right:max(20px,calc((100vw - 1320px)/2 + 28px));
-    display:inline-flex;
-    align-items:center;
-    gap:0;
-    max-width:calc(100% - 32px);
-    padding:2px;
-    border:1px solid rgba(212,163,115,.55);
-    border-radius:999px;
-    background:#FDF8EF;
-    box-shadow:0 2px 10px rgba(44,37,35,.08);
-    color:var(--ink);
-    font:500 10px/1.4 system-ui,sans-serif;
-    white-space:nowrap;
-  }
-  .hero-language-switcher .language-thumb{
-    position:absolute;
-    z-index:0;
-    top:2px;
-    bottom:2px;
-    left:var(--thumb-left,3px);
-    width:var(--thumb-width,34px);
-    border-radius:999px;
-    background:#EEDCC6;
-    pointer-events:none;
-    transition:left .38s cubic-bezier(.22,1,.36,1),width .38s cubic-bezier(.22,1,.36,1);
-  }
-  .hero-language-switcher button{
-    position:relative;
-    z-index:1;
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    min-width:34px;
-    min-height:34px;
-    padding:4px 7px;
-    border:0;
-    border-radius:999px;
-    background:transparent;
-    color:var(--ink);
-    font:inherit;
-    cursor:pointer;
-    transition:color .25s ease;
-  }
-  .hero-language-switcher button[aria-pressed="true"]{color:#3A2B24}
-  .hero-language-switcher button:focus-visible{outline:2px solid #8C5737;outline-offset:2px}
-  .hero-language-switcher #lang-ml{font-family:"Noto Sans Malayalam",sans-serif}
-  @media(max-width:760px){
-    .hero-language-switcher{top:16px;right:max(16px,env(safe-area-inset-right))}
-  }
-  @media(prefers-reduced-motion:reduce){
-    .hero-language-switcher .language-thumb{transition:none}
-  }
-  /* Menu toggle disabled.
+      position:absolute;
+      z-index:8;
+      top:clamp(16px,2.3vw,28px);
+      right:max(20px,calc((100vw - 1320px)/2 + 28px));
+      display:inline-flex;
+      align-items:center;
+      gap:0;
+      max-width:calc(100% - 32px);
+      padding:2px;
+      border:1px solid rgba(212,163,115,.55);
+      border-radius:999px;
+      background:#FDF8EF;
+      box-shadow:0 2px 10px rgba(44,37,35,.08);
+      color:var(--ink);
+      font:500 10px/1.4 system-ui,sans-serif;
+      white-space:nowrap;
+    }
+    .hero-language-switcher .language-thumb{
+      position:absolute;
+      z-index:0;
+      top:2px;
+      bottom:2px;
+      left:var(--thumb-left,3px);
+      width:var(--thumb-width,34px);
+      border-radius:999px;
+      background:#EEDCC6;
+      pointer-events:none;
+      transition:left .38s cubic-bezier(.22,1,.36,1),width .38s cubic-bezier(.22,1,.36,1);
+    }
+    .hero-language-switcher button{
+      position:relative;
+      z-index:1;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-width:34px;
+      min-height:34px;
+      padding:4px 7px;
+      border:0;
+      border-radius:999px;
+      background:transparent;
+      color:var(--ink);
+      font:inherit;
+      cursor:pointer;
+      transition:color .25s ease;
+    }
+    .hero-language-switcher button[aria-pressed="true"]{color:#3A2B24}
+    .hero-language-switcher button:focus-visible{outline:2px solid #8C5737;outline-offset:2px}
+    .hero-language-switcher #lang-ml{font-family:"Noto Sans Malayalam",sans-serif}
+    @media(max-width:760px){
+      .hero-language-switcher{top:16px;right:max(16px,env(safe-area-inset-right))}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .hero-language-switcher .language-thumb{transition:none}
+    }
+  
+  */  /* Menu toggle disabled.
   .menu-toggle{display:none;min-width:44px;min-height:44px;color:var(--charcoal);background:transparent;border:0;padding:5px;cursor:pointer;font-size:24px;line-height:1}
   */
 
@@ -503,12 +507,24 @@
   .hero .join-line,.hero .script-title,.hero .name,.hero .date-day{color:#FFF1DC}
   .hero .main-title{color:var(--ivory)}
   /* Retired navbar language button dimensions: .languages button{min-width:44px;min-height:44px} */
-  html[lang="ml"] body{font-family:"Noto Sans Malayalam",sans-serif}
-  html[lang="ml"] .script,html[lang="ml"] .rsvp-copy .display-title{font-family:"Noto Sans Malayalam",sans-serif;line-height:1.6}
-  html[lang="ml"] .name{white-space:normal;font-size:clamp(24px,4vw,48px);line-height:1.6}
-  html[lang="ml"] .section :is(h1,h2,h3,p,span){letter-spacing:normal;overflow-wrap:normal;word-break:normal}
-  html[lang="ml"] .countdown{gap:4px}
-  html[lang="ml"] .count-label{font-size:12px}
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] body{font-family:"Noto Sans Malayalam",sans-serif}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .script,html[lang="ml"] .rsvp-copy .display-title{font-family:"Noto Sans Malayalam",sans-serif;line-height:1.6}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .name{white-space:normal;font-size:clamp(24px,4vw,48px);line-height:1.6}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .section :is(h1,h2,h3,p,span){letter-spacing:normal;overflow-wrap:normal;word-break:normal}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .countdown{gap:4px}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .count-label{font-size:12px}
+*/
   @media(max-width:900px){
     .hero-heading{order:1}
     .names{order:2;margin-top:0}
@@ -525,16 +541,28 @@
     .languages button{min-width:40px}
     .header-right{gap:6px}
     */
-    html[lang="ml"] .count-label{font-size:11px}
-    html[lang="ml"] .count-item{padding-inline:2px}
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .count-label{font-size:11px}
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .count-item{padding-inline:2px}
+*/
   }
   .section { --sprig:clamp(52px,8vw,120px); --inset:clamp(4px,1vw,16px) }
   .section .baby-breath-art {width:var(--sprig);inset:auto;top:0;right:var(--inset);transform:rotate(180deg);opacity:.55}
   .section .baby-breath-art[class*="-bottom"] {top:auto;right:auto;left:var(--inset);bottom:clamp(42px,6vw,86px);transform:none}
-  @media(max-width:360px){html[lang="ml"] .countdown{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  html[lang="ml"] .venue-copy .display-title{font-size:clamp(30px,4vw,54px);overflow-wrap:anywhere}
-  html[lang="ml"] .section :is(h1,h2){overflow-wrap:anywhere;line-height:1.42}
-  html[lang="ml"] .hero .main-title,html[lang="ml"] .story-copy .display-title{font-size:clamp(27px,3.5vw,50px)}
+  @media(max-width:360px){/* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .countdown{grid-template-columns:repeat(2,minmax(0,1fr))}
+*/}
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .venue-copy .display-title{font-size:clamp(30px,4vw,54px);overflow-wrap:anywhere}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .section :is(h1,h2){overflow-wrap:anywhere;line-height:1.42}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .main-title,html[lang="ml"] .story-copy .display-title{font-size:clamp(27px,3.5vw,50px)}
+*/
 
   /* Retired logo refinements (preserved for a possible full navbar restoration):
   .brand{display:inline-flex;align-items:center;gap:7px;line-height:1}
@@ -572,8 +600,12 @@
     .save-date-month{font-size:13px}
     .rsvp-form .attendance-options button{font-size:15px;padding-inline:5px}
   }
-  html[lang="ml"] .save-date-side{font-size:clamp(12px,3.5vw,16px);letter-spacing:normal;line-height:1.4}
-  html[lang="ml"] .rsvp-form .attendance-options button{font-family:"Noto Sans Malayalam",sans-serif;font-size:clamp(13px,3.5vw,16px);font-weight:700}
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .save-date-side{font-size:clamp(12px,3.5vw,16px);letter-spacing:normal;line-height:1.4}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .rsvp-form .attendance-options button{font-family:"Noto Sans Malayalam",sans-serif;font-size:clamp(13px,3.5vw,16px);font-weight:700}
+*/
 
   /* Approved floral mockup: exactly one corner sprig in the first four sections,
      and two diagonally balanced sprigs in RSVP. No other flower instances. */
@@ -685,9 +717,15 @@
   @media(max-width:375px){
     .section .baby-breath-art.baby-breath-art--details-top,
     .section .baby-breath-art.baby-breath-art--rsvp-top{width:101px}
-    html[lang="ml"] .names{width:100%;gap:3px}
-    html[lang="ml"] .names .name{font-size:clamp(20px,5.6vw,25px);white-space:nowrap}
-    html[lang="ml"] .rings-image{width:clamp(34px,9vw,42px)}
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .names{width:100%;gap:3px}
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .names .name{font-size:clamp(20px,5.6vw,25px);white-space:nowrap}
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .rings-image{width:clamp(34px,9vw,42px)}
+*/
   }
 
   /* One continuous paper container per section. The NEXT section itself has a
@@ -846,24 +884,33 @@
   }
   .details-section .flip-hinge--left{left:-2px}
   .details-section .flip-hinge--right{right:-2px}
-  html[lang="ml"] .details-section .save-date-side{
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-side{
     font-size:clamp(12px,2.1vw,18px);
     line-height:1.5;
     letter-spacing:normal;
   }
-  html[lang="ml"] .details-section .save-date-month{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-month{
     font-family:"Noto Sans Malayalam",sans-serif;
     font-size:clamp(12px,1.8vw,19px);
     letter-spacing:normal;
   }
-  html[lang="ml"] .details-section .save-date-time{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-time{
     max-width:150px;
     color:#89563A;
     font:500 clamp(12px,2.3vw,18px)/1.5 "Noto Sans Malayalam",sans-serif;
     white-space:normal;
   }
-  html[lang="ml"] .details-section .countdown{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(5px,1.6vw,18px)}
-  html[lang="ml"] .details-section .count-label{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .countdown{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(5px,1.6vw,18px)}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .count-label{
     font-family:"Noto Sans Malayalam",sans-serif;
     font-size:clamp(8px,1.25vw,14px);
     line-height:1.45;
@@ -871,6 +918,7 @@
     overflow-wrap:anywhere;
     word-break:normal;
   }
+*/
   @media(max-width:760px){
     .details-section .save-date{
       grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
@@ -891,19 +939,27 @@
     .details-section .count-item{gap:8px}
     .details-section .count-label{font-size:clamp(10px,2.7vw,16px);min-height:2.5em;letter-spacing:.015em}
     .details-section .count-number{font-size:clamp(32px,9vw,64px)}
-    html[lang="ml"] .details-section .save-date-time{font-size:clamp(12px,3vw,16px)}
-    html[lang="ml"] .details-section .count-label{font-size:clamp(8px,2.3vw,12px)}
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-time{font-size:clamp(12px,3vw,16px)}
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .count-label{font-size:clamp(8px,2.3vw,12px)}
+*/
   }
   @media(max-width:360px){
     .details-section .save-date-side{font-size:12px}
     .details-section .save-date-day{font-size:65px}
     .details-section .save-date-month{font-size:12px}
     .details-section .save-date-time{font-size:20px}
-    .details-section .countdown,html[lang="ml"] .details-section .countdown{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+    .details-section .countdown /* Disabled Malayalam-only selector retained: html[lang="ml"] .details-section .countdown */{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
     .details-section .count-number{font-size:clamp(29px,9.4vw,34px)}
     .details-section .count-label{font-size:9px}
-    html[lang="ml"] .details-section .count-label{font-size:8px}
-    html[lang="ml"] .details-section .save-date-time{font-size:12px}
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .count-label{font-size:8px}
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-time{font-size:12px}
+*/
   }
 
   /* RSVP visual refinement: a quiet, single-column invitation rather than a wide app form. */
@@ -978,18 +1034,26 @@
   }
   .rsvp-back-link:hover{color:#FFF1DC;border-bottom-color:#FFF1DC}
   .rsvp-back-link:focus-visible{outline:2px solid #D4A373;outline-offset:4px}
-  html[lang="ml"] .rsvp-form .attendance-prompt,
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .rsvp-form .attendance-prompt,
   html[lang="ml"] .rsvp-back-link{font-family:"Noto Sans Malayalam",sans-serif}
-  html[lang="ml"] .rsvp-form .attendance-prompt{font-size:15px}
-  html[lang="ml"] .rsvp-form .attendance-options button{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .rsvp-form .attendance-prompt{font-size:15px}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .rsvp-form .attendance-options button{
     font:500 clamp(12px,3.6vw,15px)/1.45 "Noto Sans Malayalam",sans-serif;
     letter-spacing:normal;
   }
-  html[lang="ml"] .rsvp-form .form-field input,
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .rsvp-form .form-field input,
   html[lang="ml"] .rsvp-form .form-field select,
   html[lang="ml"] .rsvp-form .form-field textarea{
     font-family:"Noto Sans Malayalam",sans-serif;font-size:14px;
   }
+*/
   @media(max-width:760px){
     .rsvp-section .section-inner{
       gap:0;padding:78px 20px max(150px,calc(130px + env(safe-area-inset-bottom)));
@@ -1016,7 +1080,9 @@
     .rsvp-form .attendance-options{gap:8px}
     .rsvp-form .attendance-options button{font-size:clamp(13px,3.8vw,16px);padding-inline:6px}
     .rsvp-form .form-field label{font-size:11px}
-    html[lang="ml"] .rsvp-form .attendance-options button{font-size:clamp(12px,3.6vw,14px)}
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .rsvp-form .attendance-options button{font-size:clamp(12px,3.6vw,14px)}
+*/
   }
   @media(max-width:360px){
     .rsvp-copy .body-copy{font-size:15px}
@@ -1232,23 +1298,29 @@
   }
   .hero .flip-hinge--left{left:-2px}
   .hero .flip-hinge--right{right:-2px}
-  html[lang="ml"] .hero .countdown-heading{
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .countdown-heading{
     font:500 clamp(12px,1.6vw,17px)/1.65 "Noto Sans Malayalam",sans-serif;
     letter-spacing:normal;
     text-transform:none;
   }
-  html[lang="ml"] .hero .count-label{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .count-label{
     font:500 clamp(10px,1.6vw,17px)/1.45 "Noto Sans Malayalam",sans-serif;
     letter-spacing:normal;
     text-transform:none;
   }
+*/
   @media(max-width:760px){
     .hero .hero-countdown-block{margin-top:clamp(27px,6vw,38px)}
     .hero .hero-countdown-block{width:min(100%,360px)}
     .hero .countdown{gap:clamp(5px,1.7vw,10px)}
     .hero .count-label{font-size:clamp(10px,3vw,14px)}
     .hero .count-number{font-size:clamp(26px,8.9vw,42px)}
-    html[lang="ml"] .hero .count-label{font-size:clamp(9px,2.8vw,12px)}
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .count-label{font-size:clamp(9px,2.8vw,12px)}
+*/
   }
   @media(max-width:360px){
     .hero .countdown{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:13px}
@@ -1354,7 +1426,8 @@
     opacity:.21;
     filter:blur(14px);
   }
-  .hero .hero-language-switcher{
+  /* Disabled Malayalam toggle style retained for future re-enable.
+.hero .hero-language-switcher{
     top:clamp(16px,3.8vw,62px);
     right:clamp(16px,5.5vw,82px);
     padding:2px;
@@ -1366,41 +1439,64 @@
     font-weight:600;
     color:#FFF4E5;
   }
-  .hero .hero-language-switcher .language-thumb{
+*/
+  /* Disabled Malayalam toggle style retained for future re-enable.
+.hero .hero-language-switcher .language-thumb{
     background:#FAECD8;
     box-shadow:0 1px 3px rgba(24,31,20,.12);
   }
-  .hero .hero-language-switcher button{
+*/
+  /* Disabled Malayalam toggle style retained for future re-enable.
+.hero .hero-language-switcher button{
     min-height:clamp(36px,4.8vw,52px);
     min-width:clamp(42px,5.2vw,61px);
     padding:4px clamp(9px,1.3vw,17px);
     color:#FAECDA;
   }
-  .hero .hero-language-switcher button[aria-pressed="true"]{color:#354532}
-  .hero .hero-language-switcher #lang-ml{
+*/
+  /* Disabled Malayalam toggle style retained for future re-enable.
+.hero .hero-language-switcher button[aria-pressed="true"]{color:#354532}
+*/
+  /* Disabled Malayalam toggle style retained for future re-enable.
+.hero .hero-language-switcher #lang-ml{
     font-family:"Noto Sans Malayalam",sans-serif;
     font-size:.78em;
   }
+*/
   /* This page is static typography, not shimmering metallic text. */
   .hero :is(.hero-eyebrow,.hero-couple-title,.hero-new-beginning,.hero-event-date,.hero-event-time,.hero-date-divider span){
     animation:none;
     text-shadow:none;
   }
-  html[lang="ml"] .hero .hero-invitation :is(.hero-eyebrow,.hero-couple-title,.hero-event-date,.hero-event-time,.hero-new-beginning,.hero-photo-caption){
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .hero-invitation :is(.hero-eyebrow,.hero-couple-title,.hero-event-date,.hero-event-time,.hero-new-beginning,.hero-photo-caption){
     font-family:"Noto Sans Malayalam",sans-serif;
     letter-spacing:normal;
     line-height:1.55;
   }
-  html[lang="ml"] .hero .hero-couple-title{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .hero-couple-title{
     font-size:clamp(25px,5.8vw,60px);
     font-weight:500;
     white-space:normal;
   }
-  html[lang="ml"] .hero .hero-eyebrow{font-size:clamp(12px,2vw,19px);white-space:normal}
-  html[lang="ml"] .hero .hero-new-beginning{font-size:clamp(22px,4.1vw,43px)}
-  html[lang="ml"] .hero .hero-event-date{font-size:clamp(22px,4.1vw,42px)}
-  html[lang="ml"] .hero .hero-event-time{font-size:clamp(14px,2.5vw,22px);white-space:normal}
-  html[lang="ml"] .hero .hero-photo-caption{font-size:clamp(13px,2vw,21px)}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .hero-eyebrow{font-size:clamp(12px,2vw,19px);white-space:normal}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .hero-new-beginning{font-size:clamp(22px,4.1vw,43px)}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .hero-event-date{font-size:clamp(22px,4.1vw,42px)}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .hero-event-time{font-size:clamp(14px,2.5vw,22px);white-space:normal}
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .hero-photo-caption{font-size:clamp(13px,2vw,21px)}
+*/
   /* Mobile Page 1 proportions, consolidated in the existing hero override. */
   @media(max-width:760px){
     .hero .section-inner{
@@ -1414,8 +1510,12 @@
     .hero .hero-polaroid{width:min(62vw,430px);margin-top:clamp(30px,4.6vw,46px)}
     .hero .hero-polaroid-tape{width:19vw;min-width:58px;max-width:98px;height:clamp(19px,5.8vw,25px);top:-11px}
     .hero .hero-photo-caption{min-height:45px;font-size:clamp(12px,3.4vw,15px);padding:7px 3px 5px;line-height:1.12}
-    .hero .hero-language-switcher{top:max(20px,env(safe-area-inset-top));right:max(20px,env(safe-area-inset-right))}
-    .hero .hero-language-switcher button{min-height:44px}
+    /* Disabled Malayalam toggle style retained for future re-enable.
+.hero .hero-language-switcher{top:max(20px,env(safe-area-inset-top));right:max(20px,env(safe-area-inset-right))}
+*/
+    /* Disabled Malayalam toggle style retained for future re-enable.
+.hero .hero-language-switcher button{min-height:44px}
+*/
     .hero .hero-breath--top{top:-24px;left:-34px;width:clamp(85px,23vw,100px);transform:rotate(18deg);opacity:.89}
     .hero .hero-breath--top-soft{top:-47px;left:74px;width:clamp(100px,24vw,116px);transform:rotate(-24deg);opacity:.22;filter:blur(12px)}
     .hero .hero-breath--bottom{right:-53px;bottom:-25px;width:clamp(130px,38vw,165px);transform:rotate(-32deg);opacity:.88}
@@ -1433,8 +1533,12 @@
     .hero .hero-event-time{font-size:clamp(15px,4.1vw,18px);letter-spacing:.12em}
     .hero .hero-polaroid{width:min(62vw,340px)}
     .hero .hero-photo-caption{font-size:clamp(12px,3.4vw,15px);padding-inline:3px}
-    .hero .hero-language-switcher button{min-width:39px;min-height:44px;padding:3px 9px}
-    html[lang="ml"] .hero .hero-couple-title{font-size:clamp(23px,6.2vw,27px)}
+    /* Disabled Malayalam toggle style retained for future re-enable.
+.hero .hero-language-switcher button{min-width:39px;min-height:44px;padding:3px 9px}
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .hero .hero-couple-title{font-size:clamp(23px,6.2vw,27px)}
+*/
   }
 
 
@@ -1498,23 +1602,31 @@
     align-items:center;
     font-size:clamp(12px,1.7vw,19px);
   }
-  html[lang="ml"] .details-section .save-date-weekday{
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-weekday{
     font:500 clamp(16px,2vw,23px)/1.5 "Noto Sans Malayalam",sans-serif;
     letter-spacing:normal;
   }
-  html[lang="ml"] .details-section .save-date-month{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-month{
     font:500 clamp(17px,2.1vw,24px)/1.5 "Noto Sans Malayalam",sans-serif;
     letter-spacing:normal;
   }
-  html[lang="ml"] .details-section .save-date-time{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-time{
     font:500 clamp(17px,2.1vw,24px)/1.5 "Noto Sans Malayalam",sans-serif;
     white-space:normal;
   }
-  html[lang="ml"] .details-section .countdown-heading{
+*/
+  /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .countdown-heading{
     font:500 clamp(12px,1.6vw,17px)/1.65 "Noto Sans Malayalam",sans-serif;
     letter-spacing:normal;
     text-transform:none;
   }
+*/
   @media(max-width:760px){
     .details-section .section-inner{
       padding-top:clamp(64px,10vw,82px);
@@ -1574,33 +1686,45 @@
       letter-spacing:.11em;
     }
     .details-section .count-label{font-size:clamp(10px,3vw,14px);min-height:0}
-    html[lang="ml"] .details-section .save-date-weekday{
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-weekday{
       font-size:clamp(17px,4.8vw,22px);
     }
-    html[lang="ml"] .details-section .save-date-month{
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-month{
       font-size:clamp(21px,6vw,29px);
     }
-    html[lang="ml"] .details-section .save-date-time{
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-time{
       max-width:100%;
       font-size:clamp(21px,6.3vw,30px);
       line-height:1.5;
     }
-    html[lang="ml"] .details-section .countdown-heading{
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .countdown-heading{
       max-width:100%;
       font-size:clamp(12px,3.5vw,15px);
       line-height:1.6;
     }
-    html[lang="ml"] .details-section .count-label{
+*/
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .count-label{
       font-size:clamp(9px,2.8vw,12px);
       line-height:1.45;
     }
+*/
   }
   @media(max-width:360px){
     .details-section .save-date-weekday{font-size:20px}
     .details-section .save-date-month{font-size:26px}
     .details-section .save-date-year{font-size:22px}
     .details-section .save-date-time{font-size:29px}
-    html[lang="ml"] .details-section .save-date-time{font-size:20px}
+    /* Disabled Malayalam-only style retained for future re-enable.
+html[lang="ml"] .details-section .save-date-time{font-size:20px}
+*/
   }
 
   </style></head>
@@ -1623,11 +1747,13 @@
 
 <main>
   <section class="section hero deckled-transition" id="home" aria-labelledby="main-title">
+    <!-- Malayalam language toggle disabled; markup retained for future re-enable.
     <div class="hero-language-switcher" role="group" aria-label="Choose language">
-      <span class="language-thumb" aria-hidden="true"></span>
-      <button type="button" id="lang-en" aria-label="English" aria-pressed="true">EN</button>
-      <button type="button" id="lang-ml" aria-label="മലയാളം" aria-pressed="false">മലയാളം</button>
-    </div>
+          <span class="language-thumb" aria-hidden="true"></span>
+          <button type="button" id="lang-en" aria-label="English" aria-pressed="true">EN</button>
+          <button type="button" id="lang-ml" aria-label="മലയാളം" aria-pressed="false">മലയാളം</button>
+        </div>
+    -->
 
     <!-- Two crisp sprigs and three diffused layers recreate the reference photo's depth. -->
     <img class="hero-breath hero-breath--top" src="assets/babys-breath.png" alt="" aria-hidden="true" width="256" height="256">
@@ -1638,7 +1764,7 @@
 
     <div class="section-inner">
       <div class="hero-invitation">
-        <p class="hero-eyebrow reveal" data-i18n="join">Join us to celebrate</p>
+        <p class="hero-eyebrow reveal" data-i18n="join">The Engagement Ceremony</p>
         <h1 class="hero-couple-title reveal" id="main-title">
           <span data-i18n="arathy">Arathy</span><span class="hero-ampersand"> &amp; </span><span data-i18n="pranav">Pranav</span>
         </h1>
@@ -1757,27 +1883,27 @@
           rsvpLabel:'Kindly', rsvpHeadline:'RSVP', attendancePrompt:'Will you be joining us?', backTop:'↑ Back to top', attendYes:"I'll be there", attendNo:'Unable to attend', nameLabel:'Your name', namePlaceholder:'Your name', guestLabel:'Number of guests', messageLabel:'Message (optional)', messagePlaceholder:'Leave a message', sendRsvp:'Send RSVP', formNotice:"Preview only — responses aren't being collected yet.", formPreview:'This is a visual draft; connect an RSVP destination before collecting responses.',
           countdownLabel:'Countdown to the engagement', passed:'Today is the day!'
         },
-        ml: {
-          occasion:'വിവാഹനിശ്ചയം', skip:'ക്ഷണക്കത്തിലേക്ക് പോകുക', /* Disabled navigation labels: navHome:'ക്ഷണക്കത്ത്', navStory:'ഞങ്ങളുടെ കഥ', navDetails:'വിവരങ്ങൾ', navVenue:'വേദി', navRsvp:'മറുപടി', */
-          join:'വിവാഹനിശ്ചയ ചടങ്ങ്', heroDate:'24 ജനുവരി 2027', celebrateHeadline:'ആഘോഷിക്കാൻ', storyKicker:'രണ്ട് പ്രധാന കഥാപാത്രങ്ങൾ. ഒരേ കഥ.', pranav:'പ്രണവ്', arathy:'ആരതി', month:'ജനു', timeLine:'ഞായറാഴ്ച ഉച്ചയ്ക്ക് 12:00 മണിക്ക്', intro:'നിങ്ങളുടെ സാന്നിധ്യവും സ്നേഹവും അനുഗ്രഹവും ഞങ്ങൾക്ക് ഏറെ വിലപ്പെട്ടതാണ്.',
-          storyLabel:'ഞങ്ങളുടെ കഥ', storyHeadline:'രണ്ട് പ്രധാന കഥാപാത്രങ്ങൾ.\nഒരേ കഥ.', storyLead:'വ്യത്യസ്ത വഴികൾ, സമാന സ്വപ്നങ്ങൾ, ഒരുമിച്ചൊരു പുതിയ അധ്യായം.', storyBody:'ഈ മനോഹരമായ പുതിയ ഘട്ടത്തിന്റെ തുടക്കത്തിൽ നിങ്ങളും ഞങ്ങളോടൊപ്പം ഉണ്ടാകണമെന്ന് ആഗ്രഹിക്കുന്നു.', collageNote:'എല്ലാ യാത്രകൾക്കും ഒരേ ടീം', collageCaption:'ഒരുമിച്ചൊരു പുതിയ അധ്യായം',
-          saveDate:'തീയതി ഓർത്തുവെക്കൂ', countdownIntro:'നമ്മുടെ ദിനത്തിലേക്കുള്ള കൗണ്ട്ഡൗൺ', sunday:'ഞായറാഴ്ച', january:'ജനുവരി', eventTime:'ഉച്ചയ്ക്ക് 12:00', days:'ദിവസങ്ങൾ', hours:'മണിക്കൂർ', minutes:'മിനിറ്റ്', seconds:'സെക്കൻഡ്',
-          venueLabel:'വേദി', venueName:'പ്രശാന്തി ഹോട്ടൽ', venueCity:'കൊല്ലം, കേരളം', qrCaption:'വേദിയുടെ സ്ഥാനം കാണാൻ സ്കാൻ ചെയ്യൂ', directions:'ലൊക്കേഷൻ കാണുക ↗',
-          rsvpLabel:'ദയവായി', rsvpHeadline:'RSVP', attendancePrompt:'നിങ്ങൾ പങ്കെടുക്കുമോ?', backTop:'↑ മുകളിലേക്ക്', attendYes:'ഞാൻ പങ്കെടുക്കും', attendNo:'പങ്കെടുക്കാൻ കഴിയില്ല', nameLabel:'നിങ്ങളുടെ പേര്', namePlaceholder:'നിങ്ങളുടെ പേര്', guestLabel:'അതിഥികളുടെ എണ്ണം', messageLabel:'സന്ദേശം (ഐച്ഛികം)', messagePlaceholder:'ഒരു സന്ദേശം എഴുതൂ', sendRsvp:'മറുപടി അയക്കൂ', formNotice:'ഇത് മാതൃക മാത്രമാണ് — മറുപടികൾ ഇപ്പോൾ ശേഖരിക്കുന്നില്ല.', formPreview:'ഇത് ദൃശ്യ കരട് മാത്രമാണ്; മറുപടികൾ ശേഖരിക്കുന്നതിന് മുമ്പ് RSVP സംവിധാനം ബന്ധിപ്പിക്കണം.',
-          countdownLabel:'വിവാഹനിശ്ചയത്തിലേക്കുള്ള കൗണ്ട്ഡൗൺ', passed:'ഇന്നാണ് ആ ദിവസം!'
-        }
+// Disabled Malayalam-only code retained for future re-enable:         ml: {
+// Disabled Malayalam-only code retained for future re-enable:           occasion:'വിവാഹനിശ്ചയം', skip:'ക്ഷണക്കത്തിലേക്ക് പോകുക', /* Disabled navigation labels: navHome:'ക്ഷണക്കത്ത്', navStory:'ഞങ്ങളുടെ കഥ', navDetails:'വിവരങ്ങൾ', navVenue:'വേദി', navRsvp:'മറുപടി', */
+// Disabled Malayalam-only code retained for future re-enable:           join:'സ്നേഹത്തോടെ ആഘോഷിക്കാൻ ക്ഷണിക്കുന്നു', heroDate:'24 ജനുവരി 2027', celebrateHeadline:'ആഘോഷിക്കാൻ', storyKicker:'രണ്ട് പ്രധാന കഥാപാത്രങ്ങൾ. ഒരേ കഥ.', pranav:'പ്രണവ്', arathy:'ആരതി', month:'ജനു', timeLine:'ഞായറാഴ്ച ഉച്ചയ്ക്ക് 12:00 മണിക്ക്', intro:'നിങ്ങളുടെ സാന്നിധ്യവും സ്നേഹവും അനുഗ്രഹവും ഞങ്ങൾക്ക് ഏറെ വിലപ്പെട്ടതാണ്.',
+// Disabled Malayalam-only code retained for future re-enable:           storyLabel:'ഞങ്ങളുടെ കഥ', storyHeadline:'രണ്ട് പ്രധാന കഥാപാത്രങ്ങൾ.\nഒരേ കഥ.', storyLead:'വ്യത്യസ്ത വഴികൾ, സമാന സ്വപ്നങ്ങൾ, ഒരുമിച്ചൊരു പുതിയ അധ്യായം.', storyBody:'ഈ മനോഹരമായ പുതിയ ഘട്ടത്തിന്റെ തുടക്കത്തിൽ നിങ്ങളും ഞങ്ങളോടൊപ്പം ഉണ്ടാകണമെന്ന് ആഗ്രഹിക്കുന്നു.', collageNote:'എല്ലാ യാത്രകൾക്കും ഒരേ ടീം', collageCaption:'ഒരുമിച്ചൊരു പുതിയ അധ്യായം',
+// Disabled Malayalam-only code retained for future re-enable:           saveDate:'തീയതി ഓർത്തുവെക്കൂ', countdownIntro:'നമ്മുടെ ദിനത്തിലേക്കുള്ള കൗണ്ട്ഡൗൺ', sunday:'ഞായറാഴ്ച', january:'ജനുവരി', eventTime:'ഉച്ചയ്ക്ക് 12:00', days:'ദിവസങ്ങൾ', hours:'മണിക്കൂർ', minutes:'മിനിറ്റ്', seconds:'സെക്കൻഡ്',
+// Disabled Malayalam-only code retained for future re-enable:           venueLabel:'വേദി', venueName:'പ്രശാന്തി ഹോട്ടൽ', venueCity:'കൊല്ലം, കേരളം', qrCaption:'വേദിയുടെ സ്ഥാനം കാണാൻ സ്കാൻ ചെയ്യൂ', directions:'ലൊക്കേഷൻ കാണുക ↗',
+// Disabled Malayalam-only code retained for future re-enable:           rsvpLabel:'ദയവായി', rsvpHeadline:'RSVP', attendancePrompt:'നിങ്ങൾ പങ്കെടുക്കുമോ?', backTop:'↑ മുകളിലേക്ക്', attendYes:'ഞാൻ പങ്കെടുക്കും', attendNo:'പങ്കെടുക്കാൻ കഴിയില്ല', nameLabel:'നിങ്ങളുടെ പേര്', namePlaceholder:'നിങ്ങളുടെ പേര്', guestLabel:'അതിഥികളുടെ എണ്ണം', messageLabel:'സന്ദേശം (ഐച്ഛികം)', messagePlaceholder:'ഒരു സന്ദേശം എഴുതൂ', sendRsvp:'മറുപടി അയക്കൂ', formNotice:'ഇത് മാതൃക മാത്രമാണ് — മറുപടികൾ ഇപ്പോൾ ശേഖരിക്കുന്നില്ല.', formPreview:'ഇത് ദൃശ്യ കരട് മാത്രമാണ്; മറുപടികൾ ശേഖരിക്കുന്നതിന് മുമ്പ് RSVP സംവിധാനം ബന്ധിപ്പിക്കണം.',
+// Disabled Malayalam-only code retained for future re-enable:           countdownLabel:'വിവാഹനിശ്ചയത്തിലേക്കുള്ള കൗണ്ട്ഡൗൺ', passed:'ഇന്നാണ് ആ ദിവസം!'
+// Disabled Malayalam-only code retained for future re-enable:         }
       };
       let language = 'en';
-      const langEn = byId('lang-en');
-      const langMl = byId('lang-ml');
-      const languageSwitcher = document.querySelector('.hero-language-switcher');
-      function syncLanguageThumb() {
-        const selected = langEn.getAttribute('aria-pressed') === 'true' ? langEn : langMl;
-        languageSwitcher.style.setProperty('--thumb-left', selected.offsetLeft + 'px');
-        languageSwitcher.style.setProperty('--thumb-width', selected.offsetWidth + 'px');
-      }
-      window.addEventListener('resize', syncLanguageThumb);
-      if (document.fonts) document.fonts.ready.then(syncLanguageThumb);
+// Disabled Malayalam toggle code retained for future re-enable:       const langEn = byId('lang-en');
+// Disabled Malayalam toggle code retained for future re-enable:       const langMl = byId('lang-ml');
+// Disabled Malayalam toggle code retained for future re-enable:       const languageSwitcher = document.querySelector('.hero-language-switcher');
+// Disabled Malayalam toggle code retained for future re-enable:       function syncLanguageThumb() {
+// Disabled Malayalam toggle code retained for future re-enable:         const selected = langEn.getAttribute('aria-pressed') === 'true' ? langEn : langMl;
+// Disabled Malayalam toggle code retained for future re-enable:         languageSwitcher.style.setProperty('--thumb-left', selected.offsetLeft + 'px');
+// Disabled Malayalam toggle code retained for future re-enable:         languageSwitcher.style.setProperty('--thumb-width', selected.offsetWidth + 'px');
+// Disabled Malayalam toggle code retained for future re-enable:       }
+// Disabled Malayalam toggle code retained for future re-enable:       window.addEventListener('resize', syncLanguageThumb);
+// Disabled Malayalam toggle code retained for future re-enable:       if (document.fonts) document.fonts.ready.then(syncLanguageThumb);
       /* Disabled navigation DOM references:
       const menuToggle = byId('menu-toggle');
       const nav = byId('main-nav');
@@ -1804,9 +1930,9 @@
           const value = translations[next][node.dataset.i18nPlaceholder];
           if (value !== undefined) node.placeholder = value;
         });
-        langEn.setAttribute('aria-pressed', String(next === 'en'));
-        langMl.setAttribute('aria-pressed', String(next === 'ml'));
-        syncLanguageThumb();
+// Disabled Malayalam toggle code retained for future re-enable:         langEn.setAttribute('aria-pressed', String(next === 'en'));
+// Disabled Malayalam toggle code retained for future re-enable:         langMl.setAttribute('aria-pressed', String(next === 'ml'));
+// Disabled Malayalam toggle code retained for future re-enable:         syncLanguageThumb();
         byId('countdown').setAttribute('aria-label', next === 'en' ? 'Countdown to the engagement' : 'വിവാഹനിശ്ചയത്തിലേക്കുള്ള കൗണ്ട്ഡൗൺ');
         /* Disabled menu accessibility label:
         menuToggle.setAttribute('aria-label', next === 'ml' ? (menuToggle.getAttribute('aria-expanded') === 'true' ? 'മെനു അടയ്ക്കുക' : 'മെനു തുറക്കുക') : (menuToggle.getAttribute('aria-expanded') === 'true' ? 'Close navigation' : 'Open navigation'));
@@ -1832,8 +1958,8 @@
       window.addEventListener('scroll', syncBackToTop, {passive:true});
       window.addEventListener('resize', syncBackToTop);
       syncBackToTop();
-      langEn.addEventListener('click', () => setLanguage('en'));
-      langMl.addEventListener('click', () => setLanguage('ml'));
+// Disabled Malayalam toggle code retained for future re-enable:       langEn.addEventListener('click', () => setLanguage('en'));
+// Disabled Malayalam toggle code retained for future re-enable:       langMl.addEventListener('click', () => setLanguage('ml'));
 
       /* Disabled section-navigation handlers, link-close behavior and Escape handling:
       menuToggle.addEventListener('click', () => {
@@ -1874,7 +2000,9 @@
         byId('minutes').textContent = String(minutes).padStart(2, '0');
         byId('seconds').textContent = String(seconds).padStart(2, '0');
       }
-      try { setLanguage(localStorage.getItem('invitation-language') || 'en'); } catch (_) { setLanguage('en'); }
+      // Disabled Malayalam language persistence retained for future re-enable.
+      // try { setLanguage(localStorage.getItem('invitation-language') || 'en'); } catch (_) { setLanguage('en'); }
+      setLanguage('en');
       updateCountdown();
       window.setInterval(updateCountdown, 1000);
 
@@ -1887,7 +2015,7 @@
       let sending = false, completed = false, pendingPayload = null, statusKey = 'ready';
       const messages = {
         en: {ready:'Your response will be shared privately with the couple.', sending:'Sending your RSVP…', success:'Thank you! Your RSVP has been received.', error:'We could not confirm your RSVP. Please try again; retrying will not duplicate it.', invalid:'Please enter your name (up to 100 characters).', send:'Send RSVP', sent:'RSVP received'},
-        ml: {ready:'നിങ്ങളുടെ മറുപടി ദമ്പതികളുമായി സ്വകാര്യമായി പങ്കിടും.', sending:'നിങ്ങളുടെ മറുപടി അയയ്ക്കുന്നു…', success:'നന്ദി! നിങ്ങളുടെ മറുപടി ലഭിച്ചു.', error:'മറുപടി ലഭിച്ചതായി സ്ഥിരീകരിക്കാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക; ഒരേ മറുപടി രണ്ടുതവണ രേഖപ്പെടുത്തില്ല.', invalid:'ദയവായി നിങ്ങളുടെ പേര് നൽകുക (100 അക്ഷരങ്ങൾ വരെ).', send:'മറുപടി അയക്കൂ', sent:'മറുപടി ലഭിച്ചു'}
+// Disabled Malayalam-only code retained for future re-enable:         ml: {ready:'നിങ്ങളുടെ മറുപടി ദമ്പതികളുമായി സ്വകാര്യമായി പങ്കിടും.', sending:'നിങ്ങളുടെ മറുപടി അയയ്ക്കുന്നു…', success:'നന്ദി! നിങ്ങളുടെ മറുപടി ലഭിച്ചു.', error:'മറുപടി ലഭിച്ചതായി സ്ഥിരീകരിക്കാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക; ഒരേ മറുപടി രണ്ടുതവണ രേഖപ്പെടുത്തില്ല.', invalid:'ദയവായി നിങ്ങളുടെ പേര് നൽകുക (100 അക്ഷരങ്ങൾ വരെ).', send:'മറുപടി അയക്കൂ', sent:'മറുപടി ലഭിച്ചു'}
       };
       status.removeAttribute('data-i18n');
       submit.removeAttribute('data-i18n');
@@ -1920,7 +2048,10 @@
         if (!name || name.length > 100) {
           statusKey = 'invalid'; renderRsvpStatus(); byId('guest-name').focus(); return;
         }
+        /* Disabled Malayalam RSVP language selection retained for future re-enable.
         const values = {name,attendance:attendanceInput.value,guests:attendanceInput.value === 'no' ? 0 : Number(byId('guest-count').value),message:byId('guest-message').value.trim(),language:document.documentElement.lang === 'ml' ? 'ml' : 'en',source:'https://tiyajfrancis.github.io/engagement-webpage/',website:trap.value};
+        */
+        const values = {name,attendance:attendanceInput.value,guests:attendanceInput.value === 'no' ? 0 : Number(byId('guest-count').value),message:byId('guest-message').value.trim(),language:'en',source:'https://tiyajfrancis.github.io/engagement-webpage/',website:trap.value};
         const fingerprint = JSON.stringify(values);
         if (!pendingPayload || pendingPayload.fingerprint !== fingerprint) {
           pendingPayload = {fingerprint,body:{...values,submissionId:crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)+'-'+Math.random().toString(36).slice(2)}};
