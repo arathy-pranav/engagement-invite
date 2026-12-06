@@ -19,9 +19,7 @@
   <title>Arathy &amp; Pranav | Engagement Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Disabled Malayalam font link retained for future re-enable.
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Noto+Sans+Malayalam:wght@400;500;600&display=swap" rel="stylesheet">
--->
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
   <style>
   :root {
     --terracotta:#A75D43;
@@ -113,7 +111,6 @@
     @media(prefers-reduced-motion:reduce){
       .hero-language-switcher .language-thumb{transition:none}
     }
-  
   */  /* Menu toggle disabled.
   .menu-toggle{display:none;min-width:44px;min-height:44px;color:var(--charcoal);background:transparent;border:0;padding:5px;cursor:pointer;font-size:24px;line-height:1}
   */
@@ -1206,10 +1203,32 @@ html[lang="ml"] .rsvp-form .attendance-options button{font-size:clamp(12px,3.6vw
     text-transform:uppercase;
     white-space:nowrap;
   }
+  .hero .hero-venue-location{
+    margin:clamp(8px,1.2vw,13px) 0 0;
+    color:rgba(248,234,219,.9);
+    font:500 clamp(13px,2vw,20px)/1.3 "Cormorant Garamond",serif;
+    letter-spacing:.06em;
+  }
+  .hero .hero-scroll-cue{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin:clamp(23px,3.5vw,38px) 0 0;
+    padding:0 0 6px;
+    border-bottom:1px solid rgba(248,234,219,.52);
+    color:#F8EADB;
+    font:600 11px/1.4 system-ui,sans-serif;
+    letter-spacing:.12em;
+    text-decoration:none;
+    text-transform:uppercase;
+    transition:color .2s ease,border-color .2s ease,transform .2s ease;
+  }
+  .hero .hero-scroll-cue span:last-child{font-size:16px;line-height:1}
+  .hero .hero-scroll-cue:hover{border-color:#FFF0DD;color:#FFF0DD;transform:translateY(2px)}
   /* Page 1 keeps the existing centered editorial system, with the date countdown replacing the photo as the closing focal point. */
   .hero .hero-countdown-block{
-    width:min(100%,52vw,760px);
-    margin:clamp(30px,4.5vw,52px) auto 0;
+    width:min(100%,42vw,600px);
+    margin:clamp(25px,3.5vw,42px) auto 0;
   }
   .hero .countdown-heading{
     margin:0 auto clamp(15px,2vw,22px);
@@ -1222,7 +1241,7 @@ html[lang="ml"] .rsvp-form .attendance-options button{font-size:clamp(12px,3.6vw
   .hero .countdown{
     display:grid;
     grid-template-columns:repeat(4,minmax(0,1fr));
-    gap:clamp(7px,2vw,22px);
+    gap:clamp(5px,1.5vw,16px);
     width:100%;
     margin:0 auto;
   }
@@ -1230,7 +1249,7 @@ html[lang="ml"] .rsvp-form .attendance-options button{font-size:clamp(12px,3.6vw
     display:flex;
     flex-direction:column;
     align-items:stretch;
-    gap:clamp(8px,1.3vw,13px);
+    gap:clamp(6px,1vw,10px);
     min-width:0;
     padding:0;
     background:none;
@@ -1244,7 +1263,7 @@ html[lang="ml"] .rsvp-form .attendance-options button{font-size:clamp(12px,3.6vw
     justify-content:center;
     min-height:0;
     color:#F8EADB;
-    font:500 clamp(12px,1.7vw,19px)/1.15 "Cormorant Garamond",serif;
+    font:500 clamp(11px,1.5vw,17px)/1.15 "Cormorant Garamond",serif;
     letter-spacing:.045em;
     text-transform:uppercase;
   }
@@ -1278,7 +1297,7 @@ html[lang="ml"] .rsvp-form .attendance-options button{font-size:clamp(12px,3.6vw
     position:relative;
     z-index:1;
     color:#89502D;
-    font:500 clamp(34px,8.9vw,89px)/1 "Cormorant Garamond",serif;
+    font:500 clamp(28px,7.5vw,74px)/1 "Cormorant Garamond",serif;
     font-variant-numeric:lining-nums tabular-nums;
     letter-spacing:-.035em;
     white-space:nowrap;
@@ -1314,10 +1333,10 @@ html[lang="ml"] .hero .count-label{
 */
   @media(max-width:760px){
     .hero .hero-countdown-block{margin-top:clamp(27px,6vw,38px)}
-    .hero .hero-countdown-block{width:min(100%,360px)}
-    .hero .countdown{gap:clamp(5px,1.7vw,10px)}
-    .hero .count-label{font-size:clamp(10px,3vw,14px)}
-    .hero .count-number{font-size:clamp(26px,8.9vw,42px)}
+    .hero .hero-countdown-block{width:min(100%,300px)}
+    .hero .countdown{gap:clamp(4px,1.4vw,8px)}
+    .hero .count-label{font-size:clamp(9px,2.6vw,12px)}
+    .hero .count-number{font-size:clamp(23px,7.5vw,36px)}
     /* Disabled Malayalam-only style retained for future re-enable.
 html[lang="ml"] .hero .count-label{font-size:clamp(9px,2.8vw,12px)}
 */
@@ -1523,7 +1542,7 @@ html[lang="ml"] .hero .hero-photo-caption{font-size:clamp(13px,2vw,21px)}
     .hero .hero-breath--left-soft{left:-48px;bottom:-30px;width:clamp(90px,24vw,112px);transform:rotate(33deg);opacity:.16;filter:blur(14px)}
   }
   @media(max-width:420px){
-    .hero .hero-countdown-block{width:min(100%,320px)}
+    .hero .hero-countdown-block{width:min(100%,280px)}
     .hero .hero-eyebrow{font-size:11px;letter-spacing:.17em;gap:9px}
     .hero .hero-eyebrow::before,.hero .hero-eyebrow::after{width:19px}
     .hero .hero-couple-title{font-size:clamp(40px,12.8vw,58px)}
@@ -1531,6 +1550,9 @@ html[lang="ml"] .hero .hero-photo-caption{font-size:clamp(13px,2vw,21px)}
     .hero .hero-new-beginning::before,.hero .hero-new-beginning::after{flex-basis:14px}
     .hero .hero-event-date{font-size:clamp(28px,7.4vw,34px)}
     .hero .hero-event-time{font-size:clamp(15px,4.1vw,18px);letter-spacing:.12em}
+    .hero .hero-venue-location{font-size:clamp(12px,3.6vw,15px)}
+    .hero .hero-breath--bottom{width:clamp(105px,31vw,135px);opacity:.72}
+    .hero .hero-breath--bottom-soft{width:clamp(78px,23vw,105px);opacity:.13}
     .hero .hero-polaroid{width:min(62vw,340px)}
     .hero .hero-photo-caption{font-size:clamp(12px,3.4vw,15px);padding-inline:3px}
     /* Disabled Malayalam toggle style retained for future re-enable.
@@ -1771,6 +1793,7 @@ html[lang="ml"] .details-section .save-date-time{font-size:20px}
         <time class="hero-event-date reveal" datetime="2027-01-24" data-i18n="heroDate">24 January 2027</time>
         <div class="divider hero-date-divider reveal" aria-hidden="true"><span>♡</span></div>
         <p class="hero-event-time reveal" data-i18n="timeLine">Sunday at 12:00 PM</p>
+        <p class="hero-venue-location reveal">Prasanthi Hotel · Kollam, Kerala</p>
 
         <div class="hero-countdown-block reveal">
           <p class="countdown-heading" data-i18n="countdownIntro">Countdown to our day</p>
@@ -1793,6 +1816,7 @@ html[lang="ml"] .details-section .save-date-time{font-size:20px}
             </div>
           </div>
         </div>
+        <a class="hero-scroll-cue reveal" href="#story">Explore the invitation <span aria-hidden="true">↓</span></a>
       </div>
     </div>
   </section>
